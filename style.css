@@ -191,3 +191,8 @@ footer a:hover{color:var(--brass)}
 .oir-panel h2{margin:0}
 .oir-panel p{margin:0;color:var(--bone);opacity:.86}
 @media (max-width:860px){.oir-band{background-position:30% center}.oir-wrap{justify-content:center;min-height:0;padding-block:180px 40px}.oir-panel{padding:28px 24px}}
+
+.thesis-wide{max-width:40ch;margin:0 auto}
+.about-grid{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:64px;align-items:center}
+.about-copy{min-width:0;max-width:62ch}
+@media (max-width:860px){.about-grid{grid-template-columns:1fr;gap:40px;justify-items:center}.thesis-wide{max-width:30ch}}
