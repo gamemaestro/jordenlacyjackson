@@ -177,3 +177,10 @@ footer a:hover{color:var(--brass)}
   .thesis-left{text-align:center}
   .cards{grid-template-columns:1fr}
 }
+
+.oir-grid{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:56px;align-items:center}
+.oir-img img{display:block;width:100%;aspect-ratio:16/10;object-fit:cover;border-radius:220px 220px 12px 12px;border:1px solid var(--brass-dim)}
+.oir-copy{display:flex;flex-direction:column;gap:14px;min-width:0}
+.oir-copy h2{margin:0}
+.oir-copy p{margin:0;color:var(--stone)}
+@media (max-width:860px){.oir-grid{grid-template-columns:1fr;gap:32px}.portrait-grid .thesis-left{order:2}}
