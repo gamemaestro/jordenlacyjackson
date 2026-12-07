@@ -148,3 +148,32 @@ footer a:hover{color:var(--brass)}
   .arch figcaption,.window .tag,.news time,article.release .dateline,.facts dt{font-size:13px}
   .facts dd a,.release a{display:inline-block;padding-block:8px}
 }
+
+/* Dec 2026 refresh: record hero, masks portrait, projects and links */
+.hero-record{background:linear-gradient(90deg,var(--night) 0%,rgba(21,19,15,.92) 30%,rgba(21,19,15,.45) 55%,rgba(21,19,15,0) 78%),url(/hero-record.jpg) right center/cover no-repeat,var(--night)}
+.hero-record .wrap{grid-template-columns:minmax(0,1fr);min-height:clamp(480px,74vh,720px);align-content:center}
+.hero-record .hero-copy{max-width:620px}
+.hero-record h1{text-shadow:0 2px 30px rgba(0,0,0,.55)}
+.portrait-grid{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:64px;align-items:center}
+.arch-tall img{aspect-ratio:4/5;object-position:center 62%}
+.thesis-left{text-align:left;margin:0;max-width:22ch}
+.cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
+.card{background:var(--ash);border:1px solid var(--brass-dim);border-radius:14px;padding:28px 30px;display:flex;flex-direction:column;gap:10px;min-width:0}
+.card .tag{font-family:var(--engraved);font-size:12px;letter-spacing:.26em;text-transform:uppercase;color:var(--brass)}
+.card p{margin:0;color:var(--stone)}
+.card .more{margin-top:auto;padding-top:6px;display:flex;flex-wrap:wrap;gap:4px 22px}
+.card .more a,.card .soon{font-family:var(--engraved);font-size:12.5px;letter-spacing:.2em;text-transform:uppercase;text-decoration:none;min-height:44px;display:inline-flex;align-items:center}
+.card .soon{color:var(--stone)}
+.linklist{list-style:none;margin:0 auto;padding:0;display:flex;flex-direction:column;gap:14px;max-width:460px}
+.linklist a{display:flex;align-items:center;justify-content:center;min-height:56px;padding:10px 24px;border-radius:999px;border:1px solid var(--brass-dim);background:rgba(196,167,116,.06);font-family:var(--engraved);font-weight:600;font-size:13px;letter-spacing:.18em;text-transform:uppercase;color:var(--bone);text-decoration:none;text-align:center}
+.linklist a:hover{border-color:var(--brass);background:rgba(196,167,116,.16)}
+.linklist .feat{border-color:var(--brass)}
+.links-head{text-align:center;display:flex;flex-direction:column;align-items:center;gap:10px;padding-block:56px 8px}
+.links-head img{width:120px;height:120px;border-radius:50%;object-fit:cover;object-position:center 30%;border:1px solid var(--brass-dim)}
+@media (max-width:860px){
+  .hero-record{background:linear-gradient(180deg,rgba(21,19,15,0) 0%,rgba(21,19,15,0) 38%,rgba(21,19,15,.85) 66%,var(--night) 82%),url(/hero-record-1200.jpg) 72% top/auto 62% no-repeat,var(--night)}
+  .hero-record .wrap{min-height:min(88vh,720px);align-content:end}
+  .portrait-grid{grid-template-columns:1fr;gap:40px;justify-items:center}
+  .thesis-left{text-align:center}
+  .cards{grid-template-columns:1fr}
+}
