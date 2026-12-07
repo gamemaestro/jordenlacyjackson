@@ -184,3 +184,10 @@ footer a:hover{color:var(--brass)}
 .oir-copy h2{margin:0}
 .oir-copy p{margin:0;color:var(--stone)}
 @media (max-width:860px){.oir-grid{grid-template-columns:1fr;gap:32px}.portrait-grid .thesis-left{order:2}}
+
+.oir-band{position:relative;padding-block:0;background:linear-gradient(90deg,rgba(21,19,15,.15) 0%,rgba(21,19,15,.35) 50%,rgba(21,19,15,.7) 100%),url(/old-ink-records-scriptorium.jpg) center/cover no-repeat,var(--night);border-block:1px solid var(--brass-dim)}
+.oir-wrap{display:flex;justify-content:flex-end;align-items:center;min-height:clamp(460px,64vh,620px);padding-block:56px}
+.oir-panel{max-width:460px;display:flex;flex-direction:column;gap:14px;padding:36px 38px;border-radius:16px;background:rgba(21,19,15,.62);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);border:1px solid var(--brass-dim)}
+.oir-panel h2{margin:0}
+.oir-panel p{margin:0;color:var(--bone);opacity:.86}
+@media (max-width:860px){.oir-band{background-position:30% center}.oir-wrap{justify-content:center;min-height:0;padding-block:180px 40px}.oir-panel{padding:28px 24px}}
