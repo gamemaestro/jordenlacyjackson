@@ -344,3 +344,10 @@ h1,h2,h3{font-weight:700;letter-spacing:-.02em}
 .split .about-photo img.pos-left{object-position:22% center}
 .faq .split-copy h2{margin-bottom:8px}
 @media (max-width:860px){.split{grid-template-columns:1fr}.split .about-photo{order:-1}}
+/* Dec 9: hero headlines match the logo weight; star favicon */
+h1,.page-head h1,.hero-bp h1,article.release h1{font-weight:400}
+/* Dec 9: homepage halves: thesis left, About right */
+.thesis.thesis-wide{text-align:left;margin:0;max-width:none;width:50%;padding-right:clamp(16px,3vw,48px);box-sizing:border-box}
+.about-band .about-copy{width:50%;max-width:none;margin-left:auto;text-align:right;align-items:flex-end;box-sizing:border-box;padding-left:clamp(16px,3vw,48px)}
+.about-band .about-copy .btns{justify-content:flex-end}
+@media (max-width:860px){.thesis.thesis-wide,.about-band .about-copy{width:100%;padding:0}}
